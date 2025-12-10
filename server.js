@@ -16,7 +16,12 @@ function loadConfig() {
         return config;
     } catch (error) {
         console.error('❌ 读取配置文件失败:', error);
-        return {};
+        // 返回默认配置
+        return {
+            'Gemini-API-KEY': '',
+            'Gemini-BASE-URL': 'https://generativelanguage.googleapis.com',
+            'Gemini-MODEL': 'gemini-2.5-flash-image'
+        };
     }
 }
 
