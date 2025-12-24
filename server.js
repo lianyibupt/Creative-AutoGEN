@@ -163,7 +163,7 @@ const server = http.createServer((req, res) => {
                 // 构建请求体
                 const requestBody = {
                     input: inputs,
-                    model: 'IndexTTS-2',
+                    model: 'Spark-TTS-0.5B',
                     prompt_audio_url: promptAudioUrl,
                     prompt_text: promptText,
                     voice: 'alloy',
